@@ -1,0 +1,18 @@
+[
+    {
+        "username": "nltech90@gmail.com",
+        "password": "admin@123"
+    },
+    {
+        "username": "",
+        "password": "admin@1234"
+    },
+    {
+        "username": "nltech90@gmail.com",
+        "password": ""
+    },
+    {
+        "username": "nltech901@gmail.com",
+        "password": "admin@1233"
+    }
+]
