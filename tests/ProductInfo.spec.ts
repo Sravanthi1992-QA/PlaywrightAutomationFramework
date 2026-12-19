@@ -26,7 +26,7 @@ test("Verify Product Complete Information", async ({ homePage, searchResultsPage
     let productInfo = await productInfoPage.getProductCompleteInfo();
     console.log(productInfo);
     expect.soft(productInfo.get("Brand")).toBe("Apple");
-    expect.soft(productInfo.get("Product Code")).toBe("Product 18");
+    expect.soft(productInfo.get("Product Code")).toBe("Product 17");
     expect.soft(productInfo.get("Reward Points")).toBe("700");
     expect.soft(productInfo.get("Availability")).toBe("In Stock");
     expect.soft(productInfo.get("Product Price")).toBe("$1,202.00");

@@ -15,8 +15,8 @@ constructor(page:Page)
   this.headers=page.locator("//h2")
   this.LogoutLink=page.locator("(//a[text()='Logout'])[2]");
   this.Footers=page.locator("//footer//a");
-  // this.SearchBox=page.locator("//input[@name='search']");
-  // this.SearchButton=page.locator("//button[@class='btn btn-light btn-lg' and @type='submit']");
+  this.SearchBox=page.locator("//input[@name='search']");
+  this.SearchButton=page.locator("//button[@class='btn btn-light btn-lg' and @type='submit']");
 }
 
         async getHomePageTitle():Promise<string>
