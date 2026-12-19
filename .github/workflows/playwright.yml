@@ -30,14 +30,14 @@ jobs:
         run: npx playwright install --with-deps chromium
 
       - name: Run Playwright Tests
-        env:
-          ENV: QA
-          BASE_URL: ${{ secrets.BASE_URL }}
-          API_BASE_URL: ${{ secrets.API_BASE_URL }}
-          AUTH_TOKEN: ${{ secrets.API_TOKEN }}
-          USERNAME: ${{ secrets.USERNAME }}
-          PASSWORD: ${{ secrets.PASSWORD }}
-        run: npx playwright test --project=chromium
+  env:
+    ENV: qa
+    BASE_URL: ${{ secrets.BASE_URL }}
+    USER_NAME: ${{ secrets.USER_NAME }}
+    PASSWORD: ${{ secrets.PASSWORD }}
+    API_BASE_URL: ${{ secrets.API_BASE_URL }}
+    API_TOKEN: ${{ secrets.API_TOKEN }}
+  run: npx playwright test --project=chromium
 
       - name: Upload HTML Report
         if: always()
