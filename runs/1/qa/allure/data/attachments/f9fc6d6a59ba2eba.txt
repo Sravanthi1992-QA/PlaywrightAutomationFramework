@@ -1,0 +1,4 @@
+Base URL: https://gorest.co.in
+Endpoint: /public/v2/users/8742886
+Complete URL: https://gorest.co.in/public/v2/users/8742886
+{ message: 'Resource not found' }

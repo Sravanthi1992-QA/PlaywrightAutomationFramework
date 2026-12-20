@@ -1,0 +1,9 @@
+{
+  id: 8742887,
+  name: 'Sravs1',
+  email: 'sravs1797785978296@gmail.com',
+  gender: 'female',
+  status: 'active'
+}
+Status Code is:201
+Status message is  Created

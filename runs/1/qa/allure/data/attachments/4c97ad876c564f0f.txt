@@ -1,0 +1,7 @@
+{
+  id: 8742886,
+  name: 'Sravs123',
+  email: 'sravs1797785949821@gmail.com',
+  gender: 'female',
+  status: 'active'
+}

@@ -1,0 +1,75 @@
+Base URL: https://gorest.co.in
+Endpoint: /public/v2/users/
+Complete URL: https://gorest.co.in/public/v2/users/
+[
+  {
+    id: 8742497,
+    name: 'Sravs1',
+    email: 'sravs1797774958308@gmail.com',
+    gender: 'female',
+    status: 'active'
+  },
+  {
+    id: 8742495,
+    name: 'Sravs1',
+    email: 'sravs1797774837398@gmail.com',
+    gender: 'female',
+    status: 'active'
+  },
+  {
+    id: 8742491,
+    name: 'Sravs1',
+    email: 'sravs1797774719658@gmail.com',
+    gender: 'female',
+    status: 'active'
+  },
+  {
+    id: 8742477,
+    name: 'Sravs1',
+    email: 'sravs1797773499501@gmail.com',
+    gender: 'female',
+    status: 'active'
+  },
+  {
+    id: 8742474,
+    name: 'Sravs1',
+    email: 'sravs1797773352466@gmail.com',
+    gender: 'female',
+    status: 'active'
+  },
+  {
+    id: 8742471,
+    name: 'Sravs1',
+    email: 'sravs1797772923686@gmail.com',
+    gender: 'female',
+    status: 'active'
+  },
+  {
+    id: 8742453,
+    name: 'Sravs1',
+    email: 'sravs1797769955281@gmail.com',
+    gender: 'female',
+    status: 'active'
+  },
+  {
+    id: 8741302,
+    name: 'Anjali Agarwal',
+    email: 'anjali_agarwal_61421@naidu.example',
+    gender: 'female',
+    status: 'active'
+  },
+  {
+    id: 8741211,
+    name: 'Sravs1',
+    email: 'sravs1797705266187@gmail.com',
+    gender: 'female',
+    status: 'active'
+  },
+  {
+    id: 8741205,
+    name: 'Sravs1',
+    email: 'sravs1797704294146@gmail.com',
+    gender: 'female',
+    status: 'active'
+  }
+]
