@@ -23,7 +23,7 @@ test("Forgot Password Link Exists Test", async({loginPage})=>
 
 });
 
-test("Actual User Login", async({loginPage, homePage})=>
+test("Actual User Login @sanity", async({loginPage, homePage})=>
 {
    await loginPage.dologin(process.env.USER_NAME!, process.env.PASSWORD!);
    let Title=await homePage.getHomePageTitle();
