@@ -17,7 +17,7 @@ test("Home Page Title test", async({homePage})=>
 });
 
 
-test("Home Page LogOut Availability Test",async({homePage})=>
+test("Home Page LogOut Availability Test @sanity",async({homePage})=>
 {
    let isLogoutLinkAvailable:boolean= await homePage.isLogoutLinkAvailable();
    expect(isLogoutLinkAvailable).toBeTruthy();
