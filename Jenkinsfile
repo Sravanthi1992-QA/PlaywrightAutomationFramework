@@ -58,9 +58,9 @@ pipeline {
 
         MAVEN_HOME = tool 'maven'
 
-        NODEJS_HOME = tool 'nodeJs'
+        NODEJS_HOME = tool 'NodeJs'
         
-        JAVA_HOME  = tool 'jdk17'
+        JAVA_HOME  = tool 'jdk-21'
 
     }
 
